@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SIGMA Web - Inicio de Sesión</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="login-screen">
+    <div class="login-card">
+      <div style="display: flex; align-items: center; gap: 12px; margin-bottom: 20px;">
+        <div class="logo-placeholder" style="width: 40px; height: 40px;"><img src="logo del GPSST.jpg" alt="Logo SIGMA Web" style="width: 100%; height: 100%; object-fit: contain;"></div>
+        <div>
+          <h1>Acceso al Sistema</h1>
+          <span class="label-meta">SIGMA Web - Automatización de Inspecciones</span>
+        </div>
+      </div>
+
+      <form>
+        <div class="form-group">
+          <label for="email">Correo electrónico registrado</label>
+          <input type="email" id="email" class="input-control" placeholder="inspector@empresa.com" value="gabriel.pajaro@sigma-web.co">
+        </div>
+
+        <div class="form-group">
+          <label for="password">Contraseña</label>
+          <input type="password" id="password" class="input-control" placeholder="••••••••••••" value="12345678">
+        </div>
+
+        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 24px;">
+          <label style="display: flex; align-items: center; gap: 6px; font-size: 13px; cursor: pointer;">
+            <input type="checkbox" checked> Mantener sesión activa
+          </label>
+          <a href="dashboard.html" class="link-accent">¿Olvidaste tu contraseña?</a>
+        </div>
+
+        <a href="dashboard.html" class="btn-primary" style="width: 100%; height: 44px;">
+          Ingresar al sistema
+        </a>
+      </form>
+    </div>
+  </div>
+</body>
+</html>

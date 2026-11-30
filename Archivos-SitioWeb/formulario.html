@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SIGMA Web - Nueva Inspección</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-layout">
+    <aside class="sidebar">
+      <div>
+        <div class="brand-box">
+          <div class="logo-placeholder"><img src="logo del GPSST.jpg" alt="Logo SIGMA Web" style="width: 100%; height: 100%; object-fit: contain;"></div>
+          <strong>SIGMA Web</strong>
+        </div>
+        <ul class="nav-list">
+          <li><a href="dashboard.html" class="nav-link">Tablero</a></li>
+          <li><a href="formulario.html" class="nav-link active">Inspecciones</a></li>
+          <li><a href="reporte.html" class="nav-link">Reportes</a></li>
+          <li><a href="configuracion.html" class="nav-link">Configuración</a></li>
+        </ul>
+      </div>
+      <div>
+        <a href="index.html" class="nav-link" style="font-size: 13px; color: var(--text-muted);">← Cerrar sesión</a>
+      </div>
+    </aside>
+
+    <main class="main-content">
+      <div class="page-header">
+        <div>
+          <h1>Nueva Inspección Técnica</h1>
+          <span class="label-meta">Captura estructurada con validación normativa automática</span>
+        </div>
+        <span class="badge">Radicado Automático: # INS-2026-085</span>
+      </div>
+
+      <div class="stepper">
+        <div class="step">1. Datos generales</div>
+        <div class="step active"><strong>2. Lista de verificación normativa</strong></div>
+        <div class="step">3. Evidencias y cierre</div>
+      </div>
+
+      <div class="two-col-form">
+        <div class="card-white">
+          <div class="form-group">
+            <label>Tipo de infraestructura y normativa aplicable</label>
+            <select class="input-control">
+              <option>Instalación Eléctrica Industrial · Reglamento RETIE / NTC 2050</option>
+              <option>Sistema Solar Fotovoltaico · Resolución CREG 174</option>
+              <option>Trabajo Seguro en Alturas · Resolución 4272</option>
+            </select>
+          </div>
+
+          <h2 style="margin: 20px 0 10px 0;">Matriz de Criterios Técnicos</h2>
+
+          <div class="criteria-row">
+            <span>1. Señalización de riesgo eléctrico y demarcación de área</span>
+            <div class="radio-group">
+              <label><input type="radio" name="c1" checked> Cumple</label>
+              <label><input type="radio" name="c1"> No cumple</label>
+              <label><input type="radio" name="c1"> N.A.</label>
+            </div>
+          </div>
+
+          <div class="criteria-row">
+            <span>2. Continuidad y resistencia del sistema de puesta a tierra</span>
+            <div class="radio-group">
+              <label><input type="radio" name="c2" checked> Cumple</label>
+              <label><input type="radio" name="c2"> No cumple</label>
+              <label><input type="radio" name="c2"> N.A.</label>
+            </div>
+          </div>
+
+          <div class="criteria-row">
+            <span>3. Protecciones termomagnéticas y rotulado de circuitos</span>
+            <div class="radio-group">
+              <label><input type="radio" name="c3" checked> Cumple</label>
+              <label><input type="radio" name="c3"> No cumple</label>
+              <label><input type="radio" name="c3"> N.A.</label>
+            </div>
+          </div>
+
+          <div class="criteria-row">
+            <span>4. Integridad física de canalizaciones y aislamiento</span>
+            <div class="radio-group">
+              <label><input type="radio" name="c4" checked> Cumple</label>
+              <label><input type="radio" name="c4"> No cumple</label>
+              <label><input type="radio" name="c4"> N.A.</label>
+            </div>
+          </div>
+
+          <div class="upload-box">
+            <strong>↑ Adjuntar evidencias fotográficas</strong>
+            <p class="label-meta" style="margin-top: 4px;">Arrastra archivos JPG/PNG o haz clic para seleccionar desde el dispositivo</p>
+          </div>
+
+          <div style="display: flex; justify-content: flex-end; gap: 12px; margin-top: 24px;">
+            <a href="dashboard.html" class="btn-secondary">Cancelar</a>
+            <a href="reporte.html" class="btn-primary">Procesar y Generar Reporte</a>
+          </div>
+        </div>
+
+        <div class="card">
+          <h2 style="margin-bottom: 12px;">Diagnóstico Preliminar Automático</h2>
+          <p class="label-meta" style="margin-bottom: 16px;">Cálculo en tiempo real según parámetros ingresados:</p>
+          
+          <div style="background: #FFFFFF; border: 1px solid var(--border-light); padding: 14px; border-radius: 6px; margin-bottom: 16px;">
+            <span class="label-meta">ÍNDICE DE CUMPLIMIENTO</span>
+            <div style="font-size: 24px; font-weight: 700; margin-top: 4px;">100 % (4/4)</div>
+          </div>
+
+          <div style="margin-bottom: 16px;">
+            <span class="label-meta">DICTAMEN SUGERIDO</span>
+            <div style="margin-top: 6px;"><span class="badge badge-active">Aprobado sin observaciones</span></div>
+          </div>
+
+          <p style="font-size: 13px; color: var(--text-muted);">
+            * El motor de reglas generará automáticamente el acta técnica en PDF y notificará al supervisor al procesar el registro.
+          </p>
+        </div>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

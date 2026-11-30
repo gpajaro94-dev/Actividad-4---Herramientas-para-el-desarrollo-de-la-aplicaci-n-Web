@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SIGMA Web - Tablero Operativo</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-layout">
+    <aside class="sidebar">
+      <div>
+        <div class="brand-box">
+          <div class="logo-placeholder"><img src="logo del GPSST.jpg" alt="Logo SIGMA Web" style="width: 100%; height: 100%; object-fit: contain;"></div>
+          <strong>SIGMA Web</strong>
+        </div>
+        <ul class="nav-list">
+          <li><a href="dashboard.html" class="nav-link active">Tablero</a></li>
+          <li><a href="formulario.html" class="nav-link">Inspecciones</a></li>
+          <li><a href="reporte.html" class="nav-link">Reportes</a></li>
+          <li><a href="configuracion.html" class="nav-link">Configuración</a></li>
+        </ul>
+      </div>
+      <div>
+        <a href="index.html" class="nav-link" style="font-size: 13px; color: var(--text-muted);">← Cerrar sesión</a>
+      </div>
+    </aside>
+
+    <main class="main-content">
+      <div class="page-header">
+        <div>
+          <h1>Tablero de Control Operativo</h1>
+          <span class="label-meta">Monitoreo automatizado de cumplimiento normativo e inspecciones</span>
+        </div>
+        <span class="badge">Inspector: G. Pájaro</span>
+      </div>
+
+      <div class="kpi-grid">
+        <div class="card">
+          <span class="label-meta">INSPECCIONES TOTALES (MES)</span>
+          <div class="kpi-value">128</div>
+        </div>
+        <div class="card">
+          <span class="label-meta">APROBADAS SIN HALLAZGOS</span>
+          <div class="kpi-value">104</div>
+        </div>
+        <div class="card">
+          <span class="label-meta">ALERTAS CRÍTICAS PENDIENTES</span>
+          <div class="kpi-value">24</div>
+        </div>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <input type="text" class="input-control" placeholder="🔍 Buscar por código, sede o normativa...">
+        </div>
+        <a href="formulario.html" class="btn-primary">+ Nueva Inspección</a>
+      </div>
+
+      <div class="table-wrapper">
+        <table>
+          <thead>
+            <tr>
+              <th>Código</th>
+              <th>Fecha</th>
+              <th>Infraestructura / Sede</th>
+              <th>Inspector</th>
+              <th>Estado Automático</th>
+              <th>Acción</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>#INS-2026-084</strong></td>
+              <td>15/11/2026</td>
+              <td>Subestación Norte · Tablero Principal</td>
+              <td>Gabriel Pájaro</td>
+              <td><span class="badge badge-active">Aprobado sin observaciones</span></td>
+              <td><a href="reporte.html" class="link-accent">Ver reporte →</a></td>
+            </tr>
+            <tr>
+              <td><strong>#INS-2026-083</strong></td>
+              <td>14/11/2026</td>
+              <td>Planta Industrial B · Red Media Tensión</td>
+              <td>Gabriel Pájaro</td>
+              <td><span class="badge">Requiere acción correctiva</span></td>
+              <td><a href="reporte.html" class="link-accent">Ver reporte →</a></td>
+            </tr>
+            <tr>
+              <td><strong>#INS-2026-082</strong></td>
+              <td>12/11/2026</td>
+              <td>Centro Logístico · Sistema Puesta a Tierra</td>
+              <td>Carlos Méndez</td>
+              <td><span class="badge badge-active">Aprobado sin observaciones</span></td>
+              <td><a href="reporte.html" class="link-accent">Ver reporte →</a></td>
+            </tr>
+            <tr>
+              <td><strong>#INS-2026-081</strong></td>
+              <td>10/11/2026</td>
+              <td>Edificio Administrativo · Medición EPM</td>
+              <td>Gabriel Pájaro</td>
+              <td><span class="badge badge-active">Aprobado sin observaciones</span></td>
+              <td><a href="reporte.html" class="link-accent">Ver reporte →</a></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      // ESTA ES LA SECCIÓN PARA LA DEL VIDEO. 
+      <section id="video-demostracion" class="card-white">
+        <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px;">
+          <div>
+            <h2>Demostración Aplicada del Proyecto (Video Explicativo)</h2>
+            <span class="label-meta">Sustentación técnica de la arquitectura HTML5, CSS3, JavaScript y despliegue de SIGMA Web</span>
+          </div>
+          <span class="badge badge-active">Actividad 4 · Electiva 1</span>
+        </div>
+
+        <div class="video-container">
+          <iframe
+            src="https://www.youtube.com/embed/ID_DE_TU_VIDEO"
+            title="Demostración SIGMA Web - Gabriel José Pájaro Rojas"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+            allowfullscreen>
+          </iframe>
+        </div>
+      </section>
+    </main>
+  </div>
+</body>
+</html>

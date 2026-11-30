@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SIGMA Web - Configuración</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-layout">
+    <aside class="sidebar">
+      <div>
+        <div class="brand-box">
+          <div class="logo-placeholder"><img src="logo del GPSST.jpg" alt="Logo SIGMA Web" style="width: 100%; height: 100%; object-fit: contain;"></div>
+          <strong>SIGMA Web</strong>
+        </div>
+        <ul class="nav-list">
+          <li><a href="dashboard.html" class="nav-link">Tablero</a></li>
+          <li><a href="formulario.html" class="nav-link">Inspecciones</a></li>
+          <li><a href="reporte.html" class="nav-link">Reportes</a></li>
+          <li><a href="configuracion.html" class="nav-link active">Configuración</a></li>
+        </ul>
+      </div>
+      <div>
+        <a href="index.html" class="nav-link" style="font-size: 13px; color: var(--text-muted);">← Cerrar sesión</a>
+      </div>
+    </aside>
+
+    <main class="main-content">
+      <div class="page-header">
+        <div>
+          <h1>Configuración y Reglas de Automatización</h1>
+          <span class="label-meta">Gestión de perfil técnico y disparadores automáticos del sistema</span>
+        </div>
+      </div>
+
+      <!-- Tarjeta 1: Perfil Técnico -->
+      <div class="card-white" style="margin-bottom: 24px;">
+        <h2 style="margin-bottom: 16px;">Información del Perfil Técnico</h2>
+        <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px;">
+          <div class="form-group">
+            <label>Nombre completo</label>
+            <input type="text" class="input-control" value="Gabriel José Pájaro Rojas">
+          </div>
+          <div class="form-group">
+            <label>Cargo / Especialidad</label>
+            <input type="text" class="input-control" value="Inspector Técnico · Ingeniería de Software">
+          </div>
+          <div class="form-group">
+            <label>Código de matrícula o certificación</label>
+            <input type="text" class="input-control" value="CERT-RETIE-2026-894">
+          </div>
+        </div>
+      </div>
+
+      <!-- Tarjeta 2: Reglas Automatizadas -->
+      <div class="card-white">
+        <h2 style="margin-bottom: 8px;">Reglas de Automatización y Alertas</h2>
+        
+        <div class="toggle-row">
+          <div>
+            <strong>Enviar alerta automática por correo ante hallazgos críticos</strong>
+            <p class="label-meta">Notifica inmediatamente al supervisor cuando un criterio obligatorio se marca como "No cumple".</p>
+          </div>
+          <span class="toggle-switch"></span>
+        </div>
+
+        <div class="toggle-row">
+          <div>
+            <strong>Bloquear cierre de inspección sin evidencia fotográfica</strong>
+            <p class="label-meta">Exige al menos un archivo adjunto antes de habilitar la generación del reporte final.</p>
+          </div>
+          <span class="toggle-switch"></span>
+        </div>
+
+        <div class="toggle-row">
+          <div>
+            <strong>Generar copia automática del informe en PDF al finalizar</strong>
+            <p class="label-meta">Compila los metadatos y resultados en formato estándar listo para auditoría.</p>
+          </div>
+          <span class="toggle-switch"></span>
+        </div>
+
+        <div style="display: flex; justify-content: flex-end; align-items: center; gap: 20px; margin-top: 24px;">
+          <a href="configuracion.html" class="link-accent">Restablecer valores predeterminados</a>
+          <a href="dashboard.html" class="btn-primary">Guardar Preferencias</a>
+        </div>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

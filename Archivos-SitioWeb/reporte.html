@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SIGMA Web - Reporte Técnico</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-layout">
+    <aside class="sidebar">
+      <div>
+        <div class="brand-box">
+          <div class="logo-placeholder"><img src="logo del GPSST.jpg" alt="Logo SIGMA Web" style="width: 100%; height: 100%; object-fit: contain;"></div>
+          <strong>SIGMA Web</strong>
+        </div>
+        <ul class="nav-list">
+          <li><a href="dashboard.html" class="nav-link">Tablero</a></li>
+          <li><a href="formulario.html" class="nav-link">Inspecciones</a></li>
+          <li><a href="reporte.html" class="nav-link active">Reportes</a></li>
+          <li><a href="configuracion.html" class="nav-link">Configuración</a></li>
+        </ul>
+      </div>
+      <div>
+        <a href="index.html" class="nav-link" style="font-size: 13px; color: var(--text-muted);">← Cerrar sesión</a>
+      </div>
+    </aside>
+
+    <main class="main-content">
+      <div class="page-header">
+        <div>
+          <div style="display: flex; align-items: center; gap: 12px;">
+            <h1>Reporte # INS-2026-084</h1>
+            <span class="badge badge-active">Aprobado sin observaciones</span>
+          </div>
+          <span class="label-meta">Generado automáticamente el 15/11/2026 · 10:42 AM</span>
+        </div>
+        <div style="display: flex; gap: 12px;">
+          <a href="dashboard.html" class="btn-secondary">← Volver al Tablero</a>
+          <a href="dashboard.html" class="btn-primary">↓ Exportar Informe PDF</a>
+        </div>
+      </div>
+
+      <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin-bottom: 24px;">
+        <div class="card-white">
+          <h2 style="margin-bottom: 14px;">Datos del Sitio Inspeccionado</h2>
+          <p style="margin-bottom: 8px;"><strong>Sede / Proyecto:</strong> Subestación Norte · Tablero Principal</p>
+          <p style="margin-bottom: 8px;"><strong>Ubicación:</strong> Medellin, Antioquia</p>
+          <p style="margin-bottom: 8px;"><strong>Inspector Responsable:</strong> Antoni Rodriguez</p>
+          <p><strong>Marco Normativo:</strong> RETIE / NTC 2050</p>
+        </div>
+
+        <div class="card-white">
+          <h2 style="margin-bottom: 14px;">Resumen Automatizado de Hallazgos</h2>
+          <p style="margin-bottom: 8px;"><strong>Criterios Evaluados:</strong> 4 ítems obligatorios</p>
+          <p style="margin-bottom: 8px;"><strong>Hallazgos Críticos:</strong> 0 detectados</p>
+          <p style="margin-bottom: 8px;"><strong>Nivel de Cumplimiento:</strong> 100 % conforme</p>
+          <p><strong>Conclusión del Sistema:</strong> Instalación apta para operación continua.</p>
+        </div>
+      </div>
+
+      <div class="card-white">
+        <h2 style="margin-bottom: 14px;">Registro de Evidencias Fotográficas Adjuntas</h2>
+        <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px;">
+          <div style="height: 150px; background: var(--bg-placeholder); border: 1px solid var(--border-color); border-radius: 6px; display: flex; align-items: center; justify-content: center; color: var(--text-muted);">
+            [Evidencia 01 · Tablero General]
+          </div>
+          <div style="height: 150px; background: var(--bg-placeholder); border: 1px solid var(--border-color); border-radius: 6px; display: flex; align-items: center; justify-content: center; color: var(--text-muted);">
+            [Evidencia 02 · Puesta a Tierra]
+          </div>
+          <div style="height: 150px; background: var(--bg-placeholder); border: 1px solid var(--border-color); border-radius: 6px; display: flex; align-items: center; justify-content: center; color: var(--text-muted);">
+            [Evidencia 03 · Rotulado Circuitos]
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
